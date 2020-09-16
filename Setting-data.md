@@ -21,7 +21,7 @@ storage.setIfDoesntExist('userOne', 'John Doe')
 
 There are some options available to set while using the `set` method to alter some behaviors of this method. The `options` argument of the `set` method receives an object which their keys are explained below.
 
-### hashKey
+### `hashKey`
 
 _type:_ `boolean`
 
@@ -30,7 +30,7 @@ If set to `true` the key of your data will be hashed using md5:
 storage.set('userOne', 'Adnan', { hashKey: true })
 ```
 
-### hashValue
+### `hashValue`
 
 _type:_ `boolean`
 
@@ -39,7 +39,7 @@ If set to `true` the value of your data will be hashed using md5:
 storage.set('userOne', 'Adnan', { hashValue: true })
 ```
 
-### uniqueValue
+### `uniqueValue`
 
 _type:_ `boolean`
 
@@ -56,7 +56,7 @@ storage.set('userTwo', 'Adnan', { uniqueValue: true })
 
 So the code above will throw an error.
 
-### expiresIn
+### `expiresIn`
 
 _type:_ `string` or `number`
 
@@ -65,7 +65,7 @@ Using this option you can set how long this record would exist. You can set it u
 storage.set('userOne', 'Adnan', { expiresIn: '1h' })
 ```
 
-### limit
+### `limit`
 
 _type:_ `number`
 
