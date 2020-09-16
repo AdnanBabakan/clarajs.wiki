@@ -19,7 +19,7 @@ storage.setIfDoesntExist('userOne', 'John Doe')
 
 ## Options
 
-There are some options available to set while using the `set` method to alter some behaviors of this method. The `options` argument of the `set` method receives an object which their keys are explained below.
+There are some options available to set while using the `set` or `setIfDoesntExist` methods to alter some behaviors of this method. The `options` argument of the `set` method receives an object which their keys are explained below.
 
 ### `hashKey`
 
